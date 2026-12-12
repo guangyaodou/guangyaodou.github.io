@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Compare homepage designs</title>
+  <style>
+    body { margin: 0; display: flex; flex-direction: column; height: 100vh; height: 100dvh; }
+    nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; padding: 8px; background: #162335; }
+    a { color: white; text-decoration: none; padding: 7px 12px; border-radius: 5px; font: 500 14px system-ui, sans-serif; }
+    a:hover { background: #334257; }
+    [aria-current] { background: white; color: #162335; }
+    iframe { border: 0; width: 100%; flex: 1; }
+  </style>
+</head>
+<body>
+  <nav aria-label="Choose a design">
+    <a href="#preview">Minimalist</a>
+    <a href="#sidebar">Sidebar</a>
+    <a href="#research">Research-first</a>
+    <a href="#editorial">Editorial</a>
+  </nav>
+  <iframe title="Homepage preview" src="sidebar.html"></iframe>
+  <script>
+    const links = [...document.querySelectorAll('nav a')];
+    const frame = document.querySelector('iframe');
+    function selectDesign() {
+      const selected = links.find(link => link.hash === location.hash) || links[1];
+      links.forEach(link => link.removeAttribute('aria-current'));
+      selected.setAttribute('aria-current', 'page');
+      const file = selected.hash.slice(1) + '.html';
+      if (frame.getAttribute('src') !== file) frame.src = file;
+      document.title = selected.textContent + ' · Homepage designs';
+    }
+    window.addEventListener('hashchange', selectDesign);
+    selectDesign();
+  </script>
+</body>
+</html>
