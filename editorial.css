@@ -1,0 +1,39 @@
+:root {
+  border: 0;
+  --blue: #913a25;
+  --line: #d6cec3;
+  --ink: #28221d;
+  --muted: #675c52;
+  background: #fcfaf5;
+  color: var(--ink);
+  font: 18px/1.58 Georgia, serif;
+}
+header { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px; }
+.portrait { order: -1; width: 92px; aspect-ratio: 1; object-fit: cover; object-position: 50% 25%; border-radius: 50%; }
+h1 { font-size: clamp(38px, 6vw, 76px); }
+h1 span { display: block; font-size: 20px; margin: 10px 0; }
+.role { color: var(--ink); font-size: 17px; }
+.links, .meta, summary, .entry span, .entry small, footer { font-family: -apple-system, BlinkMacSystemFont, sans-serif; }
+header .links { justify-content: center; }
+section { display: grid; grid-template-columns: 22% 1fr; padding: 30px 0; border-color: #998c7e; }
+section > * { grid-column: 2; }
+section > h2 { grid-area: 1 / 1; font: 600 13px/1.5 -apple-system, BlinkMacSystemFont, sans-serif; letter-spacing: .12em; text-transform: uppercase; color: var(--blue); padding-top: 5px; }
+section > p { margin: 0 0 12px; }
+.event { font-size: 17px; padding: 4px 0; }
+time, .year { font: 14px/1.9 ui-monospace, monospace; }
+.meta { margin-top: 0; }
+.year { color: var(--muted); }
+article { display: block; padding: 14px 0; }
+.figure { float: right; font-size: 15px; }
+.venue { color: var(--blue); background: none; padding: 0; font-size: 15px; }
+h4 { font-size: 22px; font-weight: normal; }
+.authors, article p { font-size: 16px; }
+.entry { grid-template-columns: 1fr auto; padding: 10px 0; }
+.entry div { grid-column: 1 / -1; }
+.entry img { display: none; }
+@media (max-width: 740px) {
+  section { display: block; padding: 20px 0; }
+  .entry { display: block; }
+  header { padding: 24px 0; }
+  .event { margin-bottom: 10px; }
+}
