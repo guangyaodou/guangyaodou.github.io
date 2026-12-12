@@ -12,9 +12,8 @@ a, summary { color: var(--blue); text-decoration: none; cursor: pointer; }
 a:hover, summary:hover { text-decoration: underline; text-underline-offset: 3px; }
 nav, .links, .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 22px; }
 nav, .links, summary, footer { font-size: 14px; font-weight: 600; }
-nav { padding: 18px 0; border-bottom: 1px solid var(--line); }
+nav { justify-content: center; padding: 18px 0; border-bottom: 1px solid var(--line); }
 nav a { color: var(--ink); }
-.mark { margin-right: auto; color: var(--blue); font: bold 27px Georgia, serif; letter-spacing: -1px; }
 header { display: grid; grid-template-columns: 1fr 27%; column-gap: 6%; padding: 48px 0; }
 .portrait { grid-area: 1 / 2 / 3; align-self: center; width: 100%; height: auto; border-radius: 18px; }
 h1, h2, h3, h4, strong, h4 a { margin: 0; color: var(--ink); }
@@ -60,10 +59,6 @@ footer { text-align: right; }
   .entry { grid-template-columns: 48px 1fr; column-gap: 14px; }
   .entry img { grid-row: 1 / 4; }
   .entry span { grid-column: 2; margin-bottom: 5px; }
-}
-@media (max-width: 390px) {
-  nav { justify-content: space-between; }
-  .mark { display: none; }
 }
 @media (max-width: 350px) {
   nav { gap: 4px; font-size: 12px; }
