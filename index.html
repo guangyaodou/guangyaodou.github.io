@@ -46,13 +46,14 @@
     </header>
     <section id="news">
       <h2>News</h2>
+      <div class="event"><time datetime="2026-12-16">Dec 16, 2026</time><div>We released <a href="https://guangyaodou.github.io/DeonticBench/#versions">DeonticBench v2.0</a> with 1,942 audited tasks and <a href="https://arxiv.org/pdf/2604.04443">updated results for 12 models</a>!</div></div>
       <div class="event"><time datetime="2026-12-01">Dec 01, 2026</time><div><a href="https://guangyaodou.github.io/DeonticBench/">DeonticBench</a> has been accepted to AAAI 2027! See you in Montreal!</div></div>
       <div class="event"><time datetime="2026-10-05">Oct 05, 2026</time><div>Started a new role at Amazon AGI as an Applied Scientist Intern!</div></div>
       <div class="event"><time datetime="2026-08-20">Aug 20, 2026</time><div><a href="https://arxiv.org/abs/2509.19212">SafeCoDe</a> has been accepted to EMNLP 2026. Congrats to all collaborators!</div></div>
       <div class="event"><time datetime="2026-07-20">Jul 20, 2026</time><div><a href="https://guangyaodou.github.io/DeonticBench/">DeonticBench</a> and <a href="https://guangyaodou.github.io/harbor-deonticbench/">DAR</a> are now available on arXiv!</div></div>
-      <div class="event"><time datetime="2026-06-07">Jun 07, 2026</time><div>Our new survey paper about <a href="https://www.preprints.org/frontend/manuscript/ac4a3fb07ef438e5162f84f3e4782c1a/download_pub">Inference-Time Control for Trustworthy Large Language Models</a> is now available!</div></div>
       <details>
         <summary>Earlier news</summary>
+        <div class="event"><time datetime="2026-06-07">Jun 07, 2026</time><div>Our new survey paper about <a href="https://www.preprints.org/frontend/manuscript/ac4a3fb07ef438e5162f84f3e4782c1a/download_pub">Inference-Time Control for Trustworthy Large Language Models</a> is now available!</div></div>
         <div class="event"><time datetime="2025-08-25">Aug 25, 2025</time><div>Happily started my PhD at Johns Hopkins University!</div></div>
         <div class="event"><time datetime="2025-06-02">Jun 02, 2025</time><div>Starting a role at Amazon as an Applied Scientist Intern this summer!</div></div>
         <div class="event"><time datetime="2025-05-15">May 15, 2025</time><div><a href="https://www.arxiv.org/pdf/2502.15910">MANU</a> has been accepted to ACL 2025 Main. Congrats to all collaborators!</div></div>
@@ -79,13 +80,13 @@
        </div>
       </article>
       <article id="DeonticBench">
-        <a href="images/deontic_bench_main_plot.png"><img loading="lazy" src="images/deontic_bench_main_plot.png" alt="View full DeonticBench figure"></a>
+        <a href="images/deontic_bench_main_plot.png"><img loading="lazy" src="images/deontic_bench_main_plot.png" alt="How DeonticBench uses Prolog to calculate tax from case facts and federal rules"></a>
         <div>
           <span class="venue">AAAI 2027 · Main</span>
           <h4><a href="https://guangyaodou.github.io/DeonticBench/">DeonticBench: A Benchmark for Reasoning over Rules</a></h4>
-          <div class="authors"><strong>Guangyao Dou</strong>, <a href="https://www.luisbrena.com/">Luis Brena</a>, <a href="https://akhildeo.com/">Akhil Deo</a>, <a href="https://williamjurayj.com/">William Jurayj</a>, <a href="https://jackz.io/">Jingyu Zhang</a>, <a href="https://perso.telecom-paristech.fr/holzenberger/">Nils Holzenberger</a>, <a href="https://www.cs.jhu.edu/~vandurme/">Benjamin Van Durme</a></div>
-          <div class="links"><a href="https://arxiv.org/pdf/2604.04443">Paper ↗</a> <a href="https://guangyaodou.github.io/DeonticBench/">Website ↗</a></div>
-          <details><summary>Summary</summary><p>We introduce DeonticBench, a benchmark of 6,232 tasks for evaluating rule-based reasoning in language models across domains including US federal taxes, airline baggage policies, US immigration administration, and US state housing law. The benchmark supports both language-based and computational reasoning approaches. Systems can optionally make use of provided symbolic translations. Results show current models struggle, achieving only 44.4% on numeric subsets and 46.6% on housing cases, and that fine-tuning and reinforcement learning approaches remain unreliable for solving complex rule-reasoning problems.</p></details>
+          <div class="authors"><strong>Guangyao Dou</strong>, <a href="https://www.luisbrena.com/">Luis Brena</a>, <a href="https://akhildeo.com/">Akhil Deo</a>, <a href="https://williamjurayj.com/">William Jurayj</a>, <a href="https://jackz.io/">Jingyu Zhang</a>, <a href="https://www.law.umaryland.edu/faculty--research/directory/profile/index.php?id=893">Andrew Blair-Stanek</a>, <a href="https://perso.telecom-paristech.fr/holzenberger/">Nils Holzenberger</a>, <a href="https://www.cs.jhu.edu/~vandurme/">Benjamin Van Durme</a></div>
+          <div class="links"><a href="https://arxiv.org/pdf/2604.04443">Paper ↗</a> <a href="https://guangyaodou.github.io/DeonticBench/">Website ↗</a> <a href="https://github.com/guangyaodou/DeonticBench">Code ↗</a> <a href="https://huggingface.co/datasets/gydou/DeonticBench">Dataset v2.0 ↗</a></div>
+          <details><summary>Summary</summary><p>DeonticBench v2.0 tests how well language models apply rules to 1,942 audited cases involving U.S. federal taxes, airline baggage fees, immigration appeals, and state housing law. Models can answer directly or translate the rules and facts into Prolog for a solver to execute. We provide a reference program for every case.</p><p>On the hard subsets, the best results were 74.4% accuracy on tax calculations and 72.6 macro-F1 on housing law. Because we revised the inputs and reference programs and removed some cases, scores across versions are <a href="https://guangyaodou.github.io/DeonticBench/#versions">not directly comparable</a>.</p></details>
        </div>
       </article>
       <h3 class="year">2025</h3>
